@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Cool Air ASAP - Ac Service Near Lauderhill News</title>
+    <link>https://{username}.github.io/{repo}</link>
+    <description>Latest ac service near lauderhill news and tips from Cool Air ASAP in Lauderhill, FL.</description>
+    <language>en-us</language>
+    <lastBuildDate>Tue, 05 May 2026 20:05:04 GMT</lastBuildDate>
+    <atom:link href="https://{username}.github.io/{repo}/feed.xml" rel="self" type="application/rss+xml"/>
+    <managingEditor>Gadacllc@gmail.com (Cool Air ASAP)</managingEditor>
+    <webMaster>Gadacllc@gmail.com (Cool Air ASAP)</webMaster>
+    
+  </channel>
+</rss>
